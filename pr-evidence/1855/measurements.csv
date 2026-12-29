@@ -1,2 +1,2 @@
-﻿benchmark,source,table,source_row,model,organization,harness,metric,value,unit,protocol,reported_at
-WeaveBench,https://arxiv.org/pdf/2612.29645v1#page=36,"Table 16, p. 36",NOCA with Opus 4.7,NOCA with Opus 4.7,NVIDIA,NOCA,pass_rate,42.1,percent,"All 114 hybrid GUI and shell tasks, NOCA with Opus 4.7, 48 tasks scored at least 0.80, run on 2026-12-07",2026-12-17
+﻿benchmark,source,table,source_row,model,organization,harness,metric,value,unit,protocol,reported_at,settings_source
+WeaveBench,https://arxiv.org/pdf/2612.29645v1#page=36,"Table 16, p. 36",NOCA with Opus 4.7,NOCA with Opus 4.7,NVIDIA,NOCA,pass_rate,42.1,percent,"All 114 tasks on 2026-12-07, NOCA build 33db2c4 without skills, Claude Opus 4.7 for planning, execution and assessment, screenshots, GUI and terminal, one attempt per task, 200 steps and one hour per task, GPT-5 judge, 48 tasks scored at least 0.80",2026-12-17,https://arxiv.org/pdf/2612.29645v1#page=55
